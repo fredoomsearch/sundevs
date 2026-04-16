@@ -1,0 +1,6 @@
+- [x] Patch image fallback in frontend/src/components/VideoCard.tsx
+- [x] Patch image fallback in frontend/src/components/CrownVideoCard.tsx
+- [x] Add placeholder styles in frontend/src/App.css
+- [x] Build frontend to verify no TS/CSS issues
+- [x] Re-check backend endpoint contract quickly with curl
+- [x] Final test summary and completion
